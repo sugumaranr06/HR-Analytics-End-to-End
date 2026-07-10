@@ -1,103 +1,155 @@
-# HR Analytics End-to-End Project
+# HR Analytics Dashboard
 
-## Project Overview
-This project demonstrates an end-to-end HR Analytics workflow using Python, SQL, and Power BI. The objective is to clean, analyze, and visualize HR data to generate meaningful business insights and support data-driven decision-making.
+## Overview
+
+The HR Analytics Dashboard is an end-to-end data analytics project developed to analyze employee workforce data and generate meaningful business insights. The project combines Python for data preprocessing, MySQL for database management and SQL analysis, and Power BI for interactive dashboard visualization.
+
+The dashboard enables HR professionals to monitor workforce performance, employee attrition, salary trends, job satisfaction, and department-level metrics to support data-driven decision making.
 
 ---
 
-## Project Objectives
-- Clean and preprocess HR data
-- Perform Exploratory Data Analysis (EDA)
-- Analyze employee-related metrics using SQL
-- Build an interactive Power BI dashboard
-- Generate actionable HR insights
+## Problem Statement
+
+Organizations generate a large volume of employee data, but extracting meaningful insights from this information is often challenging. This project addresses that challenge by building an interactive HR Analytics Dashboard that helps identify workforce trends, attrition patterns, salary distribution, and employee performance.
 
 ---
 
 ## Tools & Technologies
-- Python (Pandas, NumPy, Matplotlib, Seaborn)
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
 - MySQL
 - Power BI
-- Microsoft Excel
-- Jupyter Notebook
+- Power Query
+- DAX
 
 ---
 
-## Project Workflow
-
-### 1. Data Collection
-- Imported HR dataset
-
-### 2. Data Cleaning (Python)
-- Removed duplicate records
-- Handled missing values
-- Corrected data types
-- Standardized column names
-- Exported cleaned dataset
-
-### 3. SQL Analysis
-- Employee Analysis
-- Department Analysis
-- Salary Analysis
-- Attrition Analysis
-- Experience Analysis
-
-### 4. Power BI Dashboard
-- Employee Overview
-- Department-wise Analysis
-- Salary Distribution
-- Attrition Rate
-- KPI Cards
-- Interactive Filters
-
----
-
-## Project Structure
+## Project Pipeline
 
 ```
-HR-Analytics-End-to-End/
+Employee Dataset
+        │
+        ▼
+Data Cleaning (Python)
+        │
+        ▼
+MySQL Database
+        │
+        ▼
+SQL Analysis
+        │
+        ▼
+Power BI Dashboard
+        │
+        ▼
+Business Insights
+```
+
+---
+
+## Dashboard Modules
+
+### Overview
+
+- Total Employees
+- Active Employees
+- Attrition Count
+- Attrition Rate
+- Average Salary
+- Average Age
+- Average Experience
+- Gender Distribution
+- Job Satisfaction
+- Department Analysis
+
+### Attrition Analysis
+
+- Attrition by Gender
+- Attrition by Department
+- Attrition by Education Field
+- Attrition by Age Group
+- Job Role Analysis
+- Active vs Attrition Employees
+
+### Salary & Performance
+
+- Salary Hike vs Performance Rating
+- Average Salary by Department
+- Salary Distribution by Education Field
+- Department & Job Level Salary Matrix
+- Highest Paid Employees
+
+---
+
+## Project Directory
+
+```
+HR-Analytics-End-to-End-Project
 │
-├── Dataset/
-│   ├── HR_Data.csv
-│   └── HR_Data_Cleaned.csv
-│
-├── Python/
-│   └── HR_Analytics_Project.ipynb
-│
-├── SQL/
-│   └── HR_Data_Cleaning.sql
-│
-├── Power BI/
-│   └── HR_Analytics.pbix
-│
+├── Dataset
+├── Python
+│   └── HR_Data_Cleaning.ipynb
+├── SQL
+│   ├── HR_Database.sql
+│   └── SQL_Queries.sql
+├── PowerBI
+│   └── HR_Analytics_Dashboard.pbix
+├── Images
 └── README.md
 ```
 
 ---
 
-## Key Skills Demonstrated
+## Dashboard Highlights
+
+- Interactive slicers for Department, Gender, Job Role, and Attrition.
+- KPI cards for workforce metrics.
+- Dynamic DAX measures.
+- Department-wise salary comparison.
+- Employee attrition analysis.
+- Salary and performance insights.
+- Responsive dashboard design.
+
+---
+
+## Business Insights
+
+- Research & Development has the highest workforce.
+- Employee attrition is concentrated in selected departments and job roles.
+- Salary varies significantly across departments and job levels.
+- Performance ratings are positively associated with salary hikes.
+- Job satisfaction differs across employee roles.
+
+---
+
+## Skills Applied
+
 - Data Cleaning
-- Data Analysis
-- SQL Query Writing
-- Data Visualization
-- Dashboard Development
+- Data Transformation
+- Exploratory Data Analysis
+- SQL Query Development
+- Relational Database Design
+- DAX Measures
+- Data Modeling
+- Interactive Dashboard Development
 - Business Intelligence
+- Data Visualization
 
 ---
 
-## Author
 
-**Sugumaran R**
+## Future Scope
 
-**Aspiring Data Analyst**
-
-### Connect with Me
-
-- LinkedIn: https://www.linkedin.com/in/YOUR-LINKEDIN/
-- GitHub: https://github.com/sugumaranr06
+- Predict employee attrition using Machine Learning.
+- Publish dashboard to Power BI Service.
+- Automate data refresh using SQL Server.
+- Integrate real-time HR database connectivity.
 
 ---
 
-## License
+## Conclusion
 
-This project is created for learning and portfolio purposes.
+This project demonstrates a complete data analytics workflow, from raw data preparation to interactive business intelligence reporting. It highlights practical skills in Python, SQL, and Power BI while delivering actionable HR insights through an intuitive dashboard.
